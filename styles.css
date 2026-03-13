@@ -1,0 +1,23 @@
+.box {
+    width: 300px;
+    height: 150px;
+    padding: 50px;
+    border: 5px solid rgb(0, 0, 0);
+    margin: 20px auto;
+    background-color: rgba(82, 1, 152, 0.66);
+    text-align: center;
+    font-weight: bold;
+    color: white;
+ 
+}
+body {
+       background-image: url('cr7.jpg');
+    background-size : cover;
+    background-position: center;
+
+
+    
+    
+    font-family: 'Roboto', sans-serif;
+    background-color: #f0f0f0;
+}
